@@ -1,16 +1,25 @@
-BoB 13기 공통 교육에서 이경문 멘토님의 수업 중 컴파일과 링킹, git 관리에 관한 내용을 학습하고 수행한 과제입니다.
+# sum-test
 
+두 정수의 합을 출력하는 작은 C++ 프로그램입니다. BoB 13기 공통 교육에서 이경문 멘토님 수업을 들으며 compile, link, git을 연습한 과제입니다.
 
-# sum-test 
+## 빌드와 실행
 
-이 프로젝트는 두 정수의 합을 계산하는 간단한 프로그램입니다.
+```bash
+make
+./sum-test
+```
 
-## 빌드 및 실행
+```text
+The sum is 12
+```
 
-1. 빌드:
-   ```bash
-   make
+빌드한 파일은 `make clean`으로 지웁니다.
 
-2. 실행:
-    ```bash
-   ./sum-test
+## 파일
+
+| 파일 | 내용 |
+|---|---|
+| `main.cpp` | 합을 구해 출력합니다 |
+| `sum.h`, `sum.cpp` | `sum` 함수의 선언과 구현 |
+| `Makefile` | 파일마다 따로 compile한 뒤 하나로 link합니다 |
+| `report/about_git.md` | git 사용법을 정리한 글 |
